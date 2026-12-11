@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest-950: #10241A;
+  --color-forest-900: #193829;
+  --color-forest-800: #214634;
+  --color-forest-700: #2A5842;
+
+  --color-lime-500: #9DF01B;
+  --color-lime-400: #B2F745;
+
+  --color-surface-soft: #F4F6F5;
+  --color-ink-900: #16201B;
+  --color-ink-600: #5B6560;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #16201B;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle diagonal hatch band matching the reference dark-green section borders */
+.hatch-band {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(157, 240, 27, 0.08),
+    rgba(157, 240, 27, 0.08) 2px,
+    transparent 2px,
+    transparent 10px
+  );
+}
+
+/* Subtle hero dot pattern */
+.hero-dots {
+  background-image: radial-gradient(rgba(25, 56, 41, 0.12) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Subtle float animation for 3D figures */
+@keyframes float3d {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-float-3d {
+  animation: float3d 5.5s ease-in-out infinite;
+}
