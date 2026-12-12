@@ -254,7 +254,7 @@ export function ContactPage() {
                   viewBox="0 0 420 220"
                   className="h-56 w-full"
                   role="img"
-                  aria-label="MOA Electromechanical Works Location Map"
+                  aria-label="Worku PLC Location Map"
                 >
                   <defs>
                     <pattern id="mapGridGreen" width="28" height="28" patternUnits="userSpaceOnUse">
@@ -273,10 +273,10 @@ export function ContactPage() {
                   <path d="M 310 0 L 285 220" fill="none" stroke="#214634" strokeWidth="5" />
                   <rect x="195" y="72" width="88" height="58" fill="#9DF01B" fillOpacity="0.14" stroke="#9DF01B" strokeOpacity="0.55" strokeWidth="1" />
                   <text x="20" y="136" fill="#94A3B8" fontSize="8" fontFamily="monospace">
-                    RING ROAD CORRIDOR
+                    BAHIR DAR CORRIDOR
                   </text>
                   <text x="198" y="66" fill="#E2E8F0" fontSize="8" fontFamily="monospace">
-                    BOLE INDUSTRIAL HUB
+                    TANA SUB CITY
                   </text>
                   <circle cx="236" cy="101" r="22" fill="#9DF01B" fillOpacity="0.2" />
                   <circle cx="236" cy="101" r="10" fill="#9DF01B" fillOpacity="0.35" />
@@ -284,7 +284,7 @@ export function ContactPage() {
                 </svg>
 
                 <a
-                  href="https://maps.google.com/?q=9.0108,38.7805"
+                  href="https://maps.google.com/?q=11.5742,37.3614"
                   target="_blank"
                   rel="noreferrer"
                   className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-[#9DF01B] px-3.5 py-1.5 text-[10px] font-bold text-[#16201B] shadow hover:bg-[#B2F745]"
@@ -293,7 +293,7 @@ export function ContactPage() {
                 </a>
               </div>
               <div className="mt-2 font-mono text-[10px] text-[#5B6560] uppercase">
-                9.0108° N, 38.7805° E · Engineering &amp; Logistics Hub
+                11.5742° N, 37.3614° E · Tana Sub City, Bahir Dar
               </div>
             </div>
           </div>

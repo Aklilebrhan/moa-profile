@@ -40,7 +40,7 @@ const SECTORS = [
     icon: Landmark,
     title: 'Government Offices & Utilities',
     subtitle: 'Municipal Water Boards & Public Infrastructure',
-    desc: 'Grade-1 licensed execution for municipal borehole networks, public irrigation schemes, and electromechanical rehabilitation of aging pump stations.',
+    desc: 'Licensed execution for municipal borehole networks, public irrigation schemes, and electromechanical rehabilitation of aging pump stations.',
     deliverables: [
       'High-capacity vertical turbine & submersible stations',
       'Tender evaluation, supervision & commissioning QA',
@@ -105,7 +105,7 @@ export function WhoWeServePage() {
         </div>
       </section>
 
-      <CTASection title="Partner With MOA for Your Sector" />
+      <CTASection title="Partner With Worku PLC for Your Sector" />
     </div>
   );
 }

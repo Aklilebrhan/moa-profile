@@ -21,7 +21,7 @@ export function WaterSolutionsPage() {
               From Aquifer Siting to Pressurized Delivery
             </h2>
             <p className="text-sm leading-relaxed text-[#5B6560]">
-              Reliable water infrastructure demands precision below ground and above ground. MOA Electromechanical Works executes full-cycle groundwater development—combining geophysical siting, mechanized deep-well drilling, and hydraulic-matched pumping stations.
+              Reliable water infrastructure demands precision below ground and above ground. Worku PLC executes full-cycle groundwater development—combining geophysical siting, mechanized deep-well drilling, and hydraulic-matched pumping stations.
             </p>
 
             <ul className="space-y-3 text-sm text-[#16201B]">

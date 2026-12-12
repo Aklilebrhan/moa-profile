@@ -63,19 +63,19 @@ export function HomePage() {
             </div>
           </div>
 
-          {/* Right Staggered 3-Panel Rounded Collage + Circular Stamp Badge */}
+          {/* Right Half-Circle / Arch-Cornered Collage + Circular Stamp Badge */}
           <div className="relative lg:col-span-6">
-            <div className="relative mx-auto grid max-w-lg grid-cols-2 gap-3.5">
-              {/* Left Tall Card */}
+            <div className="relative mx-auto grid max-w-lg grid-cols-2 items-center gap-3.5">
+              {/* Left Column (offset down slightly, big left outer curves) */}
               <div className="space-y-3.5 pt-8">
-                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-[#101524] shadow-md">
+                <div className="overflow-hidden rounded-tl-[72px] rounded-tr-2xl rounded-bl-2xl rounded-br-2xl border border-slate-200/80 bg-[#101524] shadow-md">
                   <img
                     src="/images/3d-solar-system.jpg"
                     alt="3D Solar PV and VFD Inverter System"
-                    className="h-48 w-full object-contain p-2"
+                    className="h-44 w-full object-cover"
                   />
                 </div>
-                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md">
+                <div className="overflow-hidden rounded-tl-2xl rounded-tr-2xl rounded-bl-[72px] rounded-br-2xl border border-slate-200/80 bg-white shadow-md">
                   <img
                     src="/images/project-drilling-rig.jpg"
                     alt="Mechanized Borehole Drilling Rig"
@@ -84,29 +84,29 @@ export function HomePage() {
                 </div>
               </div>
 
-              {/* Right Tall Card */}
-              <div className="space-y-3.5">
-                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-[#101524] shadow-md">
+              {/* Right Column (taller, big right half-circle outer curves) */}
+              <div className="space-y-3.5 pb-6">
+                <div className="overflow-hidden rounded-tl-2xl rounded-tr-[88px] rounded-bl-2xl rounded-br-2xl border border-slate-200/80 bg-[#101524] shadow-md">
                   <img
                     src="/images/3d-deep-well-pump.jpg"
                     alt="3D Multistage Submersible Deep-Well Pump"
-                    className="h-52 w-full object-contain p-2"
+                    className="h-52 w-full object-cover"
                   />
                 </div>
-                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-[#101524] shadow-md">
+                <div className="overflow-hidden rounded-tl-2xl rounded-tr-2xl rounded-bl-2xl rounded-br-[88px] border border-slate-200/80 bg-[#101524] shadow-md">
                   <img
                     src="/images/3d-control-switchgear.jpg"
                     alt="3D Booster Skid and Control Switchgear"
-                    className="h-40 w-full object-contain p-2"
+                    className="h-40 w-full object-cover"
                   />
                 </div>
               </div>
 
               {/* Overlapping Circular Badge */}
-              <div className="absolute bottom-6 left-1/2 flex h-24 w-24 -translate-x-1/2 items-center justify-center rounded-full border-4 border-white bg-[#193829] text-center shadow-xl">
+              <div className="absolute bottom-4 left-4 flex h-24 w-24 items-center justify-center rounded-full border-4 border-white bg-[#193829] text-center shadow-xl sm:left-6">
                 <div>
                   <div className="text-[9px] font-bold tracking-[0.18em] text-[#9DF01B] uppercase">
-                    MOA
+                    WORKU PLC
                   </div>
                   <div className="mt-0.5 text-[10px] font-semibold leading-tight text-white">
                     Site Survey
@@ -117,7 +117,7 @@ export function HomePage() {
               </div>
 
               {/* Lime Sparkle Accent */}
-              <Sparkles className="absolute -bottom-2 right-2 h-6 w-6 text-[#9DF01B]" />
+              <Sparkles className="absolute -bottom-1 right-3 h-6 w-6 text-[#9DF01B]" />
             </div>
           </div>
         </div>
@@ -184,7 +184,7 @@ export function HomePage() {
               </h2>
 
               <p className="mt-4 text-sm leading-relaxed text-[#5B6560]">
-                MOA Electromechanical Works unites hydrogeologists, mechanical &amp; electrical engineers, and solar PV architects. From BoQ preparation and mechanized borehole drilling to VFD pump commissioning, we engineer systems built for decades of uptime.
+                Worku PLC unites hydrogeologists, mechanical &amp; electrical engineers, and solar PV architects. From BoQ preparation and mechanized borehole drilling to VFD pump commissioning, we engineer systems built for decades of uptime.
               </p>
 
               {/* Progress Bars with Lime Thumbs */}

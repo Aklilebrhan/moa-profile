@@ -21,7 +21,7 @@ export function CTASection({
             <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#10241A]">
               <img
                 src="/images/feature-workshop.jpg"
-                alt="MOA Electromechanical pump testing and engineering assembly"
+                alt="Worku PLC pump testing and engineering assembly"
                 className="h-60 w-full object-cover md:h-64"
               />
             </div>
@@ -42,7 +42,7 @@ export function CTASection({
               {title}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-300">
-              Book an on-site hydrogeological survey, solar irradiance audit, or electromechanical load assessment with our Grade-1 engineering team.
+              Book an on-site hydrogeological survey, solar irradiance audit, or electromechanical load assessment with our engineering team.
             </p>
 
             <Link
