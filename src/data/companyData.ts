@@ -114,7 +114,7 @@ export const MOCK_PROJECTS: ProjectItem[] = [
     capacity: 'Electrical & Electromechanical Design, Tender & Installation',
     client: 'SNV Ethiopia (Ref: SBD/10844/26)',
     year: '2024 – 2026',
-    image: '/images/project-solar-borehole.jpg',
+    image: '/images/projects/wonberia-water-supply.jpg',
     summary:
       'Worku PLC delivered electrical and electromechanical design, tender document preparation, procurement evaluation, and installation, monitoring, and technical support for the Wonberia Eyesus water supply system.',
   },
@@ -127,7 +127,7 @@ export const MOCK_PROJECTS: ProjectItem[] = [
     capacity: 'Electromechanical Design, Procurement & Field Support',
     client: 'SNV Ethiopia (Ref: SBD/10844/26)',
     year: '2024 – 2026',
-    image: '/images/project-water-plant.jpg',
+    image: '/images/projects/sankra-water-station.jpg',
     summary:
       'Worku PLC executed full electrical and electromechanical engineering design, tender specification, procurement document evaluation, and on-site installation monitoring for Sankra Emerging Town.',
   },
@@ -140,7 +140,7 @@ export const MOCK_PROJECTS: ProjectItem[] = [
     capacity: 'Turnkey Electromechanical Design, Tender & Monitoring',
     client: 'SNV Ethiopia (Ref: SBD/10844/26)',
     year: '2024 – 2026',
-    image: '/images/project-drilling-rig.jpg',
+    image: '/images/projects/forhe-estumit-multi-village.jpg',
     summary:
       'Worku PLC provided end-to-end electrical and electromechanical system design, tender preparation, procurement evaluation, and installation monitoring for the Forhe Estumit Multi-Village Water Supply System.',
   },
@@ -153,7 +153,7 @@ export const MOCK_PROJECTS: ProjectItem[] = [
     capacity: 'Senior Electrical & Mechanical System Design',
     client: 'Selam & Trade Share Company (via Nitro Engineering PLC · Ref: Nitro.Reg/13/18)',
     year: '2017 E.C. (2024/25)',
-    image: '/images/3d-control-switchgear.jpg',
+    image: '/images/projects/bahir-dar-g12-building.jpg',
     summary:
       'Worku PLC served as senior electromechanical design partner for a 12-floor commercial building, delivering integrated electrical power distribution, water pumping, and mechanical building systems.',
   },
@@ -166,7 +166,7 @@ export const MOCK_PROJECTS: ProjectItem[] = [
     capacity: 'Electromechanical Design & Construction Supervision',
     client: 'Getnet Amogne Development (via Nitro Engineering PLC · Ref: Nitro.Reg/13/18)',
     year: '2014 E.C. (2021/22)',
-    image: '/images/feature-workshop.jpg',
+    image: '/images/projects/mixed-use-b-g8-supervision.jpg',
     summary:
       'Worku PLC completed comprehensive electromechanical design and full construction-phase technical supervision and commissioning verification for a B+G+8 mixed-use facility in Bahir Dar.',
   },
@@ -179,7 +179,7 @@ export const MOCK_PROJECTS: ProjectItem[] = [
     capacity: 'Electrical & Mechanical Installation, Testing & Commissioning',
     client: 'Nitro Engineering PLC Partnered Projects (Ref: Nitro.Reg/13/18)',
     year: '2014 E.C. – Present',
-    image: '/images/project-hybrid-solar.jpg',
+    image: '/images/projects/electromechanical-commissioning.jpg',
     summary:
       'Worku PLC has continuously executed electrical and mechanical installations, testing, and commissioning across multiple building and water-infrastructure developments.',
   },
