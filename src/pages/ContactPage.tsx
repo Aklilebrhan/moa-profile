@@ -3,8 +3,12 @@ import { CheckCircle2, Mail, MapPin, MessageCircle, Phone, Send } from 'lucide-r
 import { PageHeader } from '../components/PageHeader';
 import { COMPANY_INFO } from '../data/companyData';
 
+const FORM_RECIPIENT_EMAIL = 'workuacha@gmail.com';
+
 export function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [formData, setFormData] = useState({
     name: '',
     organization: '',
@@ -16,9 +20,64 @@ export function ContactPage() {
     notes: '',
   });
 
-  const handleSubmit = (e: FormEvent) => {
+  const buildMailtoHref = () => {
+    const subject = encodeURIComponent(
+      `Site Survey Request: ${formData.service} - ${formData.name || 'Client'}`
+    );
+    const body = encodeURIComponent(
+      [
+        `Name: ${formData.name}`,
+        `Organization: ${formData.organization || 'N/A'}`,
+        `Phone / WhatsApp: ${formData.phone}`,
+        `Email: ${formData.email}`,
+        `Service: ${formData.service}`,
+        `Site Location: ${formData.location || 'N/A'}`,
+        `Capacity / Depth: ${formData.capacityOrDepth || 'N/A'}`,
+        `Project Brief: ${formData.notes || 'N/A'}`,
+      ].join('\n')
+    );
+    return `mailto:${FORM_RECIPIENT_EMAIL}?subject=${subject}&body=${body}`;
+  };
+
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setError(null);
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${FORM_RECIPIENT_EMAIL}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          _subject: `New Site Survey Request — ${formData.service} (${formData.name})`,
+          _template: 'table',
+          _replyto: formData.email,
+          name: formData.name,
+          organization: formData.organization || 'N/A',
+          phone: formData.phone,
+          email: formData.email,
+          service: formData.service,
+          location: formData.location || 'N/A',
+          capacityOrDepth: formData.capacityOrDepth || 'N/A',
+          notes: formData.notes || 'N/A',
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to submit form');
+      }
+
+      setSubmitted(true);
+    } catch {
+      setError(
+        'Could not send automatically right now. Please use the email button below or contact us directly.'
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -177,11 +236,24 @@ export function ContactPage() {
                   />
                 </div>
 
+                {error && (
+                  <div className="rounded-xl border border-red-200 bg-red-50 p-4 text-xs text-red-800">
+                    <p className="font-medium">{error}</p>
+                    <a
+                      href={buildMailtoHref()}
+                      className="mt-2 inline-flex items-center gap-1.5 font-bold text-[#193829] underline"
+                    >
+                      Open in Email App ({FORM_RECIPIENT_EMAIL}) →
+                    </a>
+                  </div>
+                )}
+
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#193829] px-7 py-3.5 text-xs font-semibold text-white transition-colors hover:bg-[#214634]"
+                  disabled={submitting}
+                  className="inline-flex items-center gap-2 rounded-full bg-[#193829] px-7 py-3.5 text-xs font-semibold text-white transition-colors hover:bg-[#214634] disabled:cursor-not-allowed disabled:opacity-60"
                 >
-                  Request a Site Survey / Quote →
+                  {submitting ? 'Sending Request...' : 'Request a Site Survey / Quote →'}
                 </button>
               </form>
             )}
