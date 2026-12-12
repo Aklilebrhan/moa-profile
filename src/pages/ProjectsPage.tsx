@@ -84,7 +84,7 @@ export function ProjectsPage() {
                   </div>
                   <div className="flex items-center gap-2 text-[#16201B]">
                     <Ruler className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
-                    <span className="font-mono text-[#5B6560]">WELL DEPTH:</span>
+                    <span className="font-mono text-[#5B6560]">SCALE / SCOPE:</span>
                     <span className="font-medium">{project.wellDepth}</span>
                   </div>
                   <div className="flex items-center gap-2 text-[#16201B]">

@@ -1,4 +1,4 @@
-import { Award, CheckCircle2, ShieldCheck, Users } from 'lucide-react';
+import { Award, CheckCircle2, Download, ShieldCheck, Users } from 'lucide-react';
 import { PageHeader } from '../components/PageHeader';
 import { CTASection } from '../components/CTASection';
 import { COMPANY_INFO, LICENSES, TEAM_MEMBERS } from '../data/companyData';
@@ -63,15 +63,15 @@ export function AboutPage() {
             </div>
             <div>
               <div className="text-xs font-semibold uppercase tracking-wider text-[#193829]">
-                Technical Leadership
+                Executive &amp; Technical Leadership
               </div>
               <h2 className="font-heading text-3xl font-extrabold text-[#16201B]">
-                Our Engineering Team
+                CEO &amp; Lead Engineer
               </h2>
             </div>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2">
+          <div className="grid gap-6">
             {TEAM_MEMBERS.map((member) => (
               <div
                 key={member.name}
@@ -139,15 +139,26 @@ export function AboutPage() {
           ))}
         </div>
 
-        <div className="mt-8 flex flex-wrap items-center gap-6 rounded-2xl border border-slate-200 bg-[#F4F6F5] px-6 py-4 text-xs text-[#16201B]">
-          <span className="flex items-center gap-2 font-mono font-medium">
-            <CheckCircle2 className="h-4 w-4 text-[#193829]" />
-            Registration: {COMPANY_INFO.licenseNo}
-          </span>
-          <span className="flex items-center gap-2 font-mono font-medium">
-            <CheckCircle2 className="h-4 w-4 text-[#193829]" />
-            {COMPANY_INFO.contractorGrade}
-          </span>
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-[#F4F6F5] px-6 py-4 text-xs text-[#16201B]">
+          <div className="flex flex-wrap items-center gap-6">
+            <span className="flex items-center gap-2 font-mono font-medium">
+              <CheckCircle2 className="h-4 w-4 text-[#193829]" />
+              Registration: {COMPANY_INFO.licenseNo}
+            </span>
+            <span className="flex items-center gap-2 font-mono font-medium">
+              <CheckCircle2 className="h-4 w-4 text-[#193829]" />
+              {COMPANY_INFO.contractorGrade}
+            </span>
+          </div>
+
+          <a
+            href="/documents/worku-plc-business-license.jpg"
+            download="Worku-PLC-Business-License.jpg"
+            className="inline-flex items-center gap-2 rounded-full bg-[#193829] px-5 py-2.5 text-xs font-bold text-[#9DF01B] shadow-sm transition-colors hover:bg-[#214634]"
+          >
+            <Download className="h-4 w-4" />
+            Download Business Licence
+          </a>
         </div>
       </section>
 
