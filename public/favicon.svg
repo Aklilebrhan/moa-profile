@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 116" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 116 116" fill="none">
+  <rect width="116" height="116" rx="26" fill="#FFFFFF" />
   <g transform="translate(0, 10)" fill="#0B5D27">
     <!-- Left vertical pillar -->
     <path d="M16 12C23 12 27 18 27 26V72C27 80 22 84 16 84V12Z" />

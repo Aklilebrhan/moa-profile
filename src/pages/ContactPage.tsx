@@ -284,7 +284,7 @@ export function ContactPage() {
                 </svg>
 
                 <a
-                  href="https://maps.google.com/?q=11.5742,37.3614"
+                  href="https://maps.app.goo.gl/xaEgvfwFA3PPM7tr9"
                   target="_blank"
                   rel="noreferrer"
                   className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-[#9DF01B] px-3.5 py-1.5 text-[10px] font-bold text-[#16201B] shadow hover:bg-[#B2F745]"
