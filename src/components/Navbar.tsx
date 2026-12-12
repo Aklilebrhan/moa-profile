@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { ChevronDown, Mail, MapPin, Menu, MessageCircle, Phone, Send, X } from 'lucide-react';
 import { COMPANY_INFO } from '../data/companyData';
+import { WorkuLogo } from './WorkuLogo';
 
 const SERVICE_LINKS = [
   { label: 'Solar Systems', path: '/solar-systems' },
@@ -15,12 +16,14 @@ export function Navbar() {
   const [servicesOpen, setServicesOpen] = useState(false);
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
-    `text-sm font-medium transition-colors ${
-      isActive ? 'text-[#193829] font-semibold underline decoration-[#9DF01B] decoration-2 underline-offset-4' : 'text-[#5B6560] hover:text-[#193829]'
+    `rounded-full px-3.5 py-1.5 text-sm font-medium transition-all duration-200 ${
+      isActive
+        ? 'bg-[#193829] text-[#9DF01B] font-semibold shadow-sm'
+        : 'text-[#16201B]/85 hover:bg-white/60 hover:text-[#193829]'
     }`;
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm">
+    <>
       {/* Top Utility Bar (Deep Forest Green + Slanted Electric Lime Right Wedge) */}
       <div className="hidden bg-[#193829] text-white md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6">
@@ -45,7 +48,7 @@ export function Navbar() {
           >
             <a
               href={COMPANY_INFO.phoneHref}
-              aria-label="Call MOA"
+              aria-label="Call Worku PLC"
               className="flex h-6 w-6 items-center justify-center rounded-full bg-[#193829] text-white transition-transform hover:scale-105"
             >
               <Phone className="h-3 w-3" />
@@ -79,148 +82,149 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Main White Navigation Bar */}
-      <div className="border-b border-slate-200/80 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
-          {/* Brand Logo with Overlapping Lime/Green Circles */}
-          <Link to="/" className="flex items-center gap-3" onClick={() => setMobileOpen(false)}>
-            <div className="relative flex h-9 w-11 items-center">
-              <span className="h-7 w-7 rounded-full bg-[#9DF01B]" />
-              <span className="-ml-3 h-7 w-7 rounded-full bg-[#193829] flex items-center justify-center text-[10px] font-bold text-[#9DF01B]">
-                M
-              </span>
-            </div>
-            <div className="leading-tight">
-              <span className="font-heading block text-base font-extrabold tracking-tight text-[#16201B]">
-                MOA Electromechanical
-              </span>
-              <span className="block text-[11px] font-medium text-[#5B6560]">
-                Solar · Water · Engineering
-              </span>
-            </div>
-          </Link>
-
-          {/* Desktop Links */}
-          <nav className="hidden items-center gap-7 lg:flex">
-            <NavLink to="/" end className={navLinkClass}>
-              Home
-            </NavLink>
-            <NavLink to="/about" className={navLinkClass}>
-              About Us
-            </NavLink>
-
-            <div
-              className="relative"
-              onMouseEnter={() => setServicesOpen(true)}
-              onMouseLeave={() => setServicesOpen(false)}
-            >
-              <button
-                type="button"
-                onClick={() => setServicesOpen((v) => !v)}
-                className="flex items-center gap-1 text-sm font-medium text-[#5B6560] transition-colors hover:text-[#193829]"
-              >
-                Services <ChevronDown className="h-4 w-4 text-[#193829]" />
-              </button>
-              {servicesOpen && (
-                <div className="absolute left-0 top-full w-64 pt-3">
-                  <div className="rounded-xl border border-slate-200 bg-white p-2 shadow-xl">
-                    {SERVICE_LINKS.map((item) => (
-                      <NavLink
-                        key={item.path}
-                        to={item.path}
-                        onClick={() => setServicesOpen(false)}
-                        className={({ isActive }) =>
-                          `block rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors ${
-                            isActive
-                              ? 'bg-[#193829] text-[#9DF01B]'
-                              : 'text-[#16201B] hover:bg-[#F4F6F5]'
-                          }`
-                        }
-                      >
-                        {item.label}
-                      </NavLink>
-                    ))}
-                  </div>
-                </div>
-              )}
-            </div>
-
-            <NavLink to="/who-we-serve" className={navLinkClass}>
-              Who We Serve
-            </NavLink>
-            <NavLink to="/projects" className={navLinkClass}>
-              Projects
-            </NavLink>
-            <NavLink to="/contact" className={navLinkClass}>
-              Contact
-            </NavLink>
-
+      {/* Floating Fluid iOS Clear Glass Navigation Bar */}
+      <header className="sticky top-3 z-50 mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="ios-clear-glass rounded-full px-4 py-2 sm:px-6">
+          <div className="flex items-center justify-between">
+            {/* Vectorized Worku PLC Logo */}
             <Link
-              to="/contact"
-              className="ml-2 inline-flex items-center gap-2 rounded-full bg-[#193829] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#214634]"
-            >
-              Request a Site Survey
-            </Link>
-          </nav>
-
-          {/* Mobile Menu Toggle */}
-          <button
-            type="button"
-            onClick={() => setMobileOpen((v) => !v)}
-            className="inline-flex items-center justify-center rounded-lg border border-slate-200 p-2 text-[#193829] lg:hidden"
-            aria-label="Toggle navigation"
-          >
-            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
-        </div>
-      </div>
-
-      {/* Mobile Drawer */}
-      {mobileOpen && (
-        <div className="border-b border-slate-200 bg-white px-6 py-5 lg:hidden">
-          <div className="flex flex-col space-y-3">
-            <NavLink to="/" end className={navLinkClass} onClick={() => setMobileOpen(false)}>
-              Home
-            </NavLink>
-            <NavLink to="/about" className={navLinkClass} onClick={() => setMobileOpen(false)}>
-              About Us
-            </NavLink>
-            <div className="space-y-2 border-l-2 border-[#9DF01B] pl-3 py-1">
-              <div className="text-[11px] font-semibold uppercase tracking-wider text-[#5B6560]">
-                Services
-              </div>
-              {SERVICE_LINKS.map((item) => (
-                <NavLink
-                  key={item.path}
-                  to={item.path}
-                  className={({ isActive }) =>
-                    `block text-sm ${isActive ? 'font-semibold text-[#193829]' : 'text-[#5B6560]'}`
-                  }
-                  onClick={() => setMobileOpen(false)}
-                >
-                  {item.label}
-                </NavLink>
-              ))}
-            </div>
-            <NavLink to="/who-we-serve" className={navLinkClass} onClick={() => setMobileOpen(false)}>
-              Who We Serve
-            </NavLink>
-            <NavLink to="/projects" className={navLinkClass} onClick={() => setMobileOpen(false)}>
-              Projects
-            </NavLink>
-            <NavLink to="/contact" className={navLinkClass} onClick={() => setMobileOpen(false)}>
-              Contact / Request a Quote
-            </NavLink>
-            <Link
-              to="/contact"
+              to="/"
+              className="flex items-center gap-3"
               onClick={() => setMobileOpen(false)}
-              className="mt-2 inline-flex items-center justify-center rounded-full bg-[#193829] px-5 py-3 text-xs font-semibold text-white"
             >
-              Request a Site Survey →
+              <WorkuLogo className="h-11 w-auto shrink-0" />
+              <div className="hidden border-l border-[#193829]/15 pl-3 leading-tight xl:block">
+                <span className="block text-[11px] font-semibold tracking-tight text-[#193829]">
+                  Electromechanical &amp;
+                </span>
+                <span className="block text-[11px] font-medium text-[#5B6560]">
+                  Water Works Contractor
+                </span>
+              </div>
             </Link>
+
+            {/* Desktop Links */}
+            <nav className="hidden items-center gap-1 lg:flex">
+              <NavLink to="/" end className={navLinkClass}>
+                Home
+              </NavLink>
+              <NavLink to="/about" className={navLinkClass}>
+                About Us
+              </NavLink>
+
+              <div
+                className="relative"
+                onMouseEnter={() => setServicesOpen(true)}
+                onMouseLeave={() => setServicesOpen(false)}
+              >
+                <button
+                  type="button"
+                  onClick={() => setServicesOpen((v) => !v)}
+                  className="flex items-center gap-1 rounded-full px-3.5 py-1.5 text-sm font-medium text-[#16201B]/85 transition-all duration-200 hover:bg-white/60 hover:text-[#193829]"
+                >
+                  Services <ChevronDown className="h-4 w-4 text-[#193829]" />
+                </button>
+                {servicesOpen && (
+                  <div className="absolute left-0 top-full w-64 pt-3">
+                    <div className="ios-clear-glass rounded-2xl p-2 shadow-2xl">
+                      {SERVICE_LINKS.map((item) => (
+                        <NavLink
+                          key={item.path}
+                          to={item.path}
+                          onClick={() => setServicesOpen(false)}
+                          className={({ isActive }) =>
+                            `block rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors ${
+                              isActive
+                                ? 'bg-[#193829] text-[#9DF01B]'
+                                : 'text-[#16201B] hover:bg-white/70'
+                            }`
+                          }
+                        >
+                          {item.label}
+                        </NavLink>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+
+              <NavLink to="/who-we-serve" className={navLinkClass}>
+                Who We Serve
+              </NavLink>
+              <NavLink to="/projects" className={navLinkClass}>
+                Projects
+              </NavLink>
+              <NavLink to="/contact" className={navLinkClass}>
+                Contact
+              </NavLink>
+
+              <Link
+                to="/contact"
+                className="ml-2 inline-flex items-center gap-2 rounded-full bg-[#193829] px-5 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#214634] hover:shadow-md"
+              >
+                Request a Site Survey
+              </Link>
+            </nav>
+
+            {/* Mobile Menu Toggle */}
+            <button
+              type="button"
+              onClick={() => setMobileOpen((v) => !v)}
+              className="inline-flex items-center justify-center rounded-full border border-white/60 bg-white/40 p-2 text-[#193829] backdrop-blur-md lg:hidden"
+              aria-label="Toggle navigation"
+            >
+              {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </button>
           </div>
         </div>
-      )}
-    </header>
+
+        {/* Mobile Drawer (iOS Clear Glass) */}
+        {mobileOpen && (
+          <div className="ios-clear-glass mt-2 rounded-3xl px-6 py-5 lg:hidden">
+            <div className="flex flex-col space-y-2.5">
+              <NavLink to="/" end className={navLinkClass} onClick={() => setMobileOpen(false)}>
+                Home
+              </NavLink>
+              <NavLink to="/about" className={navLinkClass} onClick={() => setMobileOpen(false)}>
+                About Us
+              </NavLink>
+              <div className="space-y-2 border-l-2 border-[#9DF01B] py-1 pl-3">
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-[#5B6560]">
+                  Services
+                </div>
+                {SERVICE_LINKS.map((item) => (
+                  <NavLink
+                    key={item.path}
+                    to={item.path}
+                    className={({ isActive }) =>
+                      `block text-sm ${isActive ? 'font-semibold text-[#193829]' : 'text-[#16201B]/80'}`
+                    }
+                    onClick={() => setMobileOpen(false)}
+                  >
+                    {item.label}
+                  </NavLink>
+                ))}
+              </div>
+              <NavLink to="/who-we-serve" className={navLinkClass} onClick={() => setMobileOpen(false)}>
+                Who We Serve
+              </NavLink>
+              <NavLink to="/projects" className={navLinkClass} onClick={() => setMobileOpen(false)}>
+                Projects
+              </NavLink>
+              <NavLink to="/contact" className={navLinkClass} onClick={() => setMobileOpen(false)}>
+                Contact / Request a Quote
+              </NavLink>
+              <Link
+                to="/contact"
+                onClick={() => setMobileOpen(false)}
+                className="mt-2 inline-flex items-center justify-center rounded-full bg-[#193829] px-5 py-3 text-xs font-semibold text-white"
+              >
+                Request a Site Survey →
+              </Link>
+            </div>
+          </div>
+        )}
+      </header>
+    </>
   );
 }

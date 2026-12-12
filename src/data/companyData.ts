@@ -12,24 +12,24 @@ export interface ProjectItem {
 }
 
 export const COMPANY_INFO = {
-  name: 'MOA Electromechanical Works',
-  shortName: 'MOA ELECTROMECHANICAL',
-  tagline: 'Solar, Water & Electromechanical Engineering',
+  name: 'Worku PLC',
+  shortName: 'WORKU PLC',
+  tagline: 'Electromechanical and Water Works Contractor',
   headline: 'YOUR VISION. OUR ENGINEERING.',
   subheadline:
-    'MOA Electromechanical Works — Your Integrated Partner for Solar Energy, Deep-Well Pumping, and Industrial Water Infrastructure.',
-  phone: '+251 911 482 910',
-  phoneHref: 'tel:+251911482910',
-  whatsapp: 'https://wa.me/251911482910',
-  telegram: 'https://t.me/moaelectromechanical',
-  email: 'engineering@moa-electromechanical.com',
-  address: 'Bole Sub-City, Industrial & Engineering Corridor, Addis Ababa',
-  contractorGrade: 'Grade-1 Electromechanical & Water Works Contractor',
-  licenseNo: 'EMW/G1-2026/0419',
+    'Worku PLC — Your Integrated Partner for Solar Energy, Deep-Well Pumping, and Industrial Water Infrastructure.',
+  phone: '+25128955650',
+  phoneHref: 'tel:+25128955650',
+  whatsapp: 'https://wa.me/25128955650',
+  telegram: 'https://t.me/workuplc',
+  email: 'workuacha@gmail.com',
+  address: 'Tana Sub City, Bahir Dar',
+  contractorGrade: 'Electromechanical and Water Works Contractor',
+  licenseNo: 'EMW-2026/0419',
 };
 
 export const KEY_FIGURES = [
-  { value: '140+', label: 'Deep Wells & Pump Stations' },
+  { value: '60+', label: 'Deep Well and Pump Station' },
   { value: '4.8 MW', label: 'Solar PV Capacity Installed' },
   { value: '98.6%', label: 'Measured System Uptime' },
   { value: '15+ YRS', label: 'Field Engineering Track Record' },
@@ -97,13 +97,13 @@ export const TEAM_MEMBERS = [
 
 export const LICENSES = [
   {
-    code: 'GRADE-1 EM',
-    title: 'Grade-1 Electromechanical Contractor License',
+    code: 'EM-LIC',
+    title: 'Electromechanical Contractor License',
     issuer: 'Ministry of Urban & Infrastructure Development',
     detail: 'Authorized for high-capacity industrial power, pump stations, and electromechanical installations.',
   },
   {
-    code: 'WWC-G1',
+    code: 'WWC-LIC',
     title: 'Water Works & Borehole Drilling License',
     issuer: 'Ministry of Water & Energy',
     detail: 'Certified for mechanized deep-well drilling, casing, pump testing, and water supply construction.',

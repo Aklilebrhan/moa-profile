@@ -8,7 +8,7 @@ export function AboutPage() {
     <div>
       <PageHeader
         eyebrow="Company Profile"
-        title="About MOA Electromechanical Works"
+        title="About Worku PLC"
         subtitle="Built on precision engineering, field-tested reliability, and integrated solar-water infrastructure delivery."
       />
 
@@ -47,7 +47,7 @@ export function AboutPage() {
                 Our Vision
               </div>
               <p className="mt-2 text-sm leading-relaxed text-[#16201B]/90">
-                To be the region’s benchmark Grade-1 electromechanical and solar-water engineering partner, recognized for technical rigor, transparent documentation, and field excellence.
+                To be the region’s benchmark electromechanical and solar-water engineering partner, recognized for technical rigor, transparent documentation, and field excellence.
               </p>
             </div>
           </div>
@@ -102,7 +102,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Licenses & Contractor Grade */}
+      {/* Licenses & Credentials */}
       <section className="mx-auto max-w-7xl px-6 py-16">
         <div className="mb-10 flex items-center gap-3">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#193829] text-[#9DF01B]">
@@ -113,7 +113,7 @@ export function AboutPage() {
               Credentials &amp; Compliance
             </div>
             <h2 className="font-heading text-3xl font-extrabold text-[#16201B]">
-              Licenses &amp; Contractor Grade
+              Licenses &amp; Credentials
             </h2>
           </div>
         </div>
@@ -151,7 +151,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      <CTASection title="Work With a Licensed Grade-1 Partner" />
+      <CTASection title="Work With a Licensed Engineering Partner" />
     </div>
   );
 }
