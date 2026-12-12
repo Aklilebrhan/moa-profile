@@ -50,53 +50,46 @@ export function ProjectsPage() {
           })}
         </div>
 
-        {/* Project Cards */}
-        <div className="grid gap-8 md:grid-cols-2">
+        {/* Project Cards (Text-Only, No Images) */}
+        <div className="grid gap-6 md:grid-cols-2">
           {filtered.map((project) => (
             <article
               key={project.id}
-              className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-lg"
+              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-lg"
             >
-              <div className="relative h-60 overflow-hidden bg-slate-100">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute left-4 top-4 rounded-full bg-[#193829] px-3.5 py-1 font-mono text-[10px] font-bold text-[#9DF01B] uppercase">
+              <div>
+                <div className="inline-flex rounded-full bg-[#193829] px-3.5 py-1 font-mono text-[10px] font-bold text-[#9DF01B] uppercase">
                   {project.category} · {project.year}
                 </div>
-              </div>
 
-              <div className="p-6">
-                <h2 className="font-heading text-xl font-bold text-[#16201B]">
+                <h2 className="font-heading mt-4 text-xl font-bold text-[#16201B]">
                   {project.title}
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-[#5B6560]">
                   {project.summary}
                 </p>
+              </div>
 
-                <div className="mt-5 grid gap-2.5 border-t border-slate-200 pt-4 text-xs">
-                  <div className="flex items-center gap-2 text-[#16201B]">
-                    <MapPin className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
-                    <span className="font-mono text-[#5B6560]">LOCATION:</span>
-                    <span className="font-medium">{project.location}</span>
-                  </div>
-                  <div className="flex items-center gap-2 text-[#16201B]">
-                    <Ruler className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
-                    <span className="font-mono text-[#5B6560]">SCALE / SCOPE:</span>
-                    <span className="font-medium">{project.wellDepth}</span>
-                  </div>
-                  <div className="flex items-center gap-2 text-[#16201B]">
-                    <Zap className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
-                    <span className="font-mono text-[#5B6560]">CAPACITY:</span>
-                    <span className="font-medium">{project.capacity}</span>
-                  </div>
-                  <div className="flex items-center gap-2 text-[#16201B]">
-                    <UserCheck className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
-                    <span className="font-mono text-[#5B6560]">CLIENT:</span>
-                    <span className="font-medium">{project.client}</span>
-                  </div>
+              <div className="mt-5 grid gap-2.5 border-t border-slate-200 pt-4 text-xs">
+                <div className="flex items-center gap-2 text-[#16201B]">
+                  <MapPin className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
+                  <span className="font-mono text-[#5B6560]">LOCATION:</span>
+                  <span className="font-medium">{project.location}</span>
+                </div>
+                <div className="flex items-center gap-2 text-[#16201B]">
+                  <Ruler className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
+                  <span className="font-mono text-[#5B6560]">SCALE / SCOPE:</span>
+                  <span className="font-medium">{project.wellDepth}</span>
+                </div>
+                <div className="flex items-center gap-2 text-[#16201B]">
+                  <Zap className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
+                  <span className="font-mono text-[#5B6560]">CAPACITY:</span>
+                  <span className="font-medium">{project.capacity}</span>
+                </div>
+                <div className="flex items-center gap-2 text-[#16201B]">
+                  <UserCheck className="h-3.5 w-3.5 shrink-0 text-[#193829]" />
+                  <span className="font-mono text-[#5B6560]">CLIENT:</span>
+                  <span className="font-medium">{project.client}</span>
                 </div>
               </div>
             </article>

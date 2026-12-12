@@ -183,4 +183,30 @@ export const MOCK_PROJECTS: ProjectItem[] = [
     summary:
       'Worku PLC has continuously executed electrical and mechanical installations, testing, and commissioning across multiple building and water-infrastructure developments.',
   },
+  {
+    id: 'proj-dangla-bottling',
+    title: 'Dangla Water Bottling Plant Electromechanical & Water Works',
+    category: 'Electromechanical',
+    location: 'Dangla, Awi Zone, Amhara Region',
+    wellDepth: 'Industrial Water Bottling Facility',
+    capacity: 'Pumping, Water Handling & Electrical Distribution',
+    client: 'Dangla Water Bottling',
+    year: 'Completed',
+    image: '/images/projects/sankra-water-station.jpg',
+    summary:
+      'Worku PLC delivered electromechanical and water-works engineering for the Dangla water bottling facility, supporting reliable water pumping, plant water handling, and electrical power distribution.',
+  },
+  {
+    id: 'proj-giyorgis-church',
+    title: 'Giyorgis Church Groundwater Extraction & Pumping System',
+    category: 'Deep Wells',
+    location: 'Giyorgis Church Compound, Amhara Region',
+    wellDepth: 'Groundwater Extraction & Pumping',
+    capacity: 'Submersible Water Extraction & Control System',
+    client: 'Giyorgis Church',
+    year: 'Completed',
+    image: '/images/projects/wonberia-water-supply.jpg',
+    summary:
+      'Worku PLC executed groundwater extraction and electromechanical pumping works for Giyorgis Church, providing dependable borehole water abstraction, electrical control, and continuous compound supply.',
+  },
 ];
